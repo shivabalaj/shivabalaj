@@ -18,8 +18,8 @@
 - 🛡️ I do penetration testing and bug bounty hunting, mainly on web applications
 - 🐍 I write my own security tools in Python
 - 📱 I build Android apps, which also helps me understand mobile attack surfaces
-- 📚 Currently learning: <!-- e.g. advanced web exploitation, API security, mobile pentesting -->
-- 🎯 Currently hunting on: <!-- e.g. HackerOne, Bugcrowd, Intigriti, private programs -->
+- 📚 Currently learning: advanced web exploitation, API security, mobile pentesting
+- 🎯 Currently hunting on: HackerOne, Bugcrowd
 
 ---
 
@@ -33,7 +33,7 @@
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
-**Security tools** <!-- keep only what you actually use -->
+**Security tools**
 
 ![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat&logo=burpsuite&logoColor=white)
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
@@ -46,17 +46,17 @@
 
 | Project | What it does | Tech |
 |---|---|---|
-| [NetworkScanner](https://github.com/shivabalaj/NeteworkScanner) | Network scanner that checks hosts with ping and scans open ports | Python |
+| [NetworkScanner](https://github.com/shivabalaj/NetworkScanner) | Network scanner that checks hosts with ping and scans open ports | Python |
 | [PasswordCrackingTool](https://github.com/shivabalaj/PasswordCrackingTool) | Tool for demonstrating password-strength weaknesses | HTML |
 | [sqllab](https://github.com/shivabalaj/sqllab) | Practice lab for learning SQL injection | PHP |
-| [Cybersecurity Assignment](https://github.com/shivabalaj/cybersecurity-assigment) | Coursework and write-ups from my cybersecurity studies | – |
+| [Cybersecurity Assignment](https://github.com/shivabalaj/cybersecurity-assignment) | Coursework and write-ups from my cybersecurity studies | – |
 
 ---
 
 ## 🐞 Bug Bounty
 
-- 🏆 Profiles: <!-- [HackerOne](https://hackerone.com/YOUR_HANDLE) • [Bugcrowd](https://bugcrowd.com/YOUR_HANDLE) -->
-- 📝 Write-ups: [Three Million Bricks to Three Million Transactions: A WordPress RCE-to-Cryptojacking Case Study](https://medium.com/@Shekaraeluri) (Medium)
+- 🏆 Profiles: [HackerOne](https://hackerone.com/YOUR_HANDLE) • [Bugcrowd](https://bugcrowd.com/YOUR_HANDLE)
+- 📝 Write-ups: [Three Million Bricks to Three Million Transactions: A WordPress RCE-to-Cryptojacking Case Study](YOUR_ARTICLE_URL)
 - 🔎 Areas I look at: XSS, SQL injection, IDOR, authentication and access-control flaws, misconfigurations
 
 ---
@@ -80,7 +80,7 @@ All tools and labs in my repositories are for **educational purposes and authori
 
 <p align="left">
   <a href="https://www.linkedin.com/in/balaji-chandrashekar-aeluri-a47a852b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/hacke_rsdream__/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.instagram.com/thehackersdream/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 <p align="center"><i>"Security is a process, not a product."</i></p>
