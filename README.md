@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Web%20App%20Security-red?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Bug%20Bounty-Active-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Status-Always%20Learning-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Focus-Web%20App%20Security-red?style=for-the-badge" alt="Focus: Web Application Security" />
+  <img src="https://img.shields.io/badge/Bug%20Bounty-Active-brightgreen?style=for-the-badge" alt="Bug bounty: Active" />
+  <img src="https://img.shields.io/badge/Status-Always%20Learning-blue?style=for-the-badge" alt="Status: Always Learning" />
 </p>
 
 ---
@@ -70,8 +70,8 @@ All tools and labs in my repositories are for **educational purposes and authori
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=shivabalaj&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivabalaj&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivabalaj&theme=tokyonight" alt="GitHub stats" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shivabalaj&theme=tokyonight" alt="Languages used in public repositories" />
 </p>
 
 ---
@@ -79,8 +79,8 @@ All tools and labs in my repositories are for **educational purposes and authori
 ## 📫 Get in Touch
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/balaji-chandrashekar-aeluri-a47a852b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://www.instagram.com/thehackersdream/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/balaji-chandrashekar-aeluri-a47a852b7/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/thehackersdream/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
 <p align="center"><i>"Security is a process, not a product."</i></p>
